@@ -1,0 +1,75 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slippify.shop | Viral Comfort</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+        .font-display { font-family: 'Archivo Black', sans-serif; }
+        .brutal-card { border: 3px solid black; box-shadow: 8px 8px 0px black; transition: 0.2s; }
+        .brutal-card:active { transform: translate(4px, 4px); box-shadow: 0px 0px 0px black; }
+        /* Attractive Text-Only Logo */
+        .logo-text { font-size: 2.2rem; letter-spacing: -3px; font-style: italic; }
+        .bg-acid { background-color: #ccff00; }
+    </style>
+</head>
+<body class="bg-[#fcfcfc] text-black pb-40">
+
+    <div class="bg-black text-acid py-2 text-center sticky top-0 z-50 overflow-hidden">
+        <p class="font-bold text-[10px] uppercase tracking-[0.2em] whitespace-nowrap">
+            LIMITED DROP • 50% OFF UNTIL MIDNIGHT • FREE SHIPPING
+        </p>
+    </div>
+
+    <header class="p-8 text-center bg-white border-b-2 border-black">
+        <h1 class="font-display logo-text uppercase tracking-tighter">
+            SLIPPI<span class="text-acid" style="-webkit-text-stroke: 1.5px black;">FY</span>
+        </h1>
+        <p class="text-[9px] font-black tracking-[0.4em] uppercase mt-2 opacity-40">Viral Home Essentials</p>
+    </header>
+
+    <main class="px-5 pt-10 grid gap-12 max-w-md mx-auto">
+        
+        <div class="brutal-card bg-white p-4 rounded-none">
+            <div class="relative border-2 border-black mb-4 overflow-hidden">
+                <img src="IMG_0675.jpg" class="w-full aspect-square object-cover" alt="Anglerfish">
+                <div class="absolute bottom-0 left-0 bg-black text-white px-3 py-1 font-display text-[10px] italic">THE OG</div>
+            </div>
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="font-display uppercase text-xl italic">Angler Pro</h3>
+                <p class="font-display text-2xl tracking-tighter">$24.99</p>
+            </div>
+            <button onclick="checkout()" class="w-full bg-black text-white py-4 font-display text-sm uppercase hover:bg-acid hover:text-black transition-colors">Add to Bag</button>
+        </div>
+
+        <div class="brutal-card bg-white p-4 rounded-none">
+            <div class="relative border-2 border-black mb-4 overflow-hidden">
+                <img src="IMG_0680.jpg" class="w-full aspect-square object-cover" alt="SoleMate">
+            </div>
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="font-display uppercase text-xl italic">SoleMate Kiss</h3>
+                <p class="font-display text-2xl tracking-tighter">$19.99</p>
+            </div>
+            <button onclick="checkout()" class="w-full bg-black text-white py-4 font-display text-sm uppercase hover:bg-acid hover:text-black transition-colors">Add to Bag</button>
+        </div>
+
+    </main>
+
+    <div class="fixed bottom-0 left-0 right-0 p-4 bg-white border-t-2 border-black z-40">
+        <button onclick="checkout()" class="w-full bg-acid py-5 font-display text-2xl border-4 border-black shadow-[8px_8px_0px_black] active:shadow-none active:translate-y-2 transition-all uppercase italic">
+            Claim Your Pair 🚀
+        </button>
+    </div>
+
+    <script>
+        function checkout() {
+            // REPLACE WITH YOUR STRIPE LINK
+            window.location.href = "https://buy.stripe.com/YOUR_STRIPE_LINK";
+        }
+    </script>
+</body>
+</html>
+
